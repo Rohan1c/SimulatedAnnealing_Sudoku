@@ -4,6 +4,7 @@ import math
 from random import choice
 import statistics 
 
+#sample sudoku problem
 startingSudoku = """
                     100007040
                     600000000
